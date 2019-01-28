@@ -5,3 +5,4 @@ I have recently seen in Twitter this infographic. My first impression was “I k
 * It says “8% of companies believe in digitization to remain in their business”. But, what kind of companies are they? Are they in some specific industry: technology, services, finances, etc?
 * It says “Digital disruptions are happening faster than ever”, but what does it mean “faster”? Since when are they comparing it? 
 
+![](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/blob/master/Blog2%20Infographic.png)
