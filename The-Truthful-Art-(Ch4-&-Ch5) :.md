@@ -2,7 +2,7 @@ In chapters 5 and 6, Cairo described the basic principles of visualization and h
 
 Furthermore, Cairo talked about data and how to explore it, or as John W. Tukey said “making graphical detective work”. He said, “The key when exploring data is find patterns and trends lurking in the data and then observe the deviations from those patterns”. Some basic terms to take into account when working with data are the mode, medium, median, and range; differentiate each of these terms helps to better understand and represent the data. 
 
-What I really liked about these chapters is that the author gives many examples of data visualizations to illustrate his point of view, and it is useful to see how one chart can be represented in many other forms and deliver a complete different message. Since I started this class, I stop every time I see an infographic, this week I found the following graph in the Financial Times and I thought how beautiful it is and how it delivers immediately the message they are trying to send, what is the name of this chart? 
+What I really liked about these chapters is that the author gives many examples of data visualizations to illustrate his point of view, and it is useful to see how one chart can be represented in many other forms and deliver a complete different message. Since I started this class, I stop every time I see an infographic, this week I found the following graph in the Financial Times and I thought how beautiful it is and how it delivers immediately the message they are trying to send. By the way, what is the name of this chart? 
 
 ![](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/blob/master/Blog3%20Infographic.png)
 
