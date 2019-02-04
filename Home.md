@@ -3,3 +3,5 @@ Welcome to the JMM-622-Infographics-and-Data-Visualization Blog!
 Post 1: [The Truthful Art (Intro, Ch1 & Ch2): The beginning](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art%E2%80%8A:-Intro,-Ch1-&-Ch2)
 <br>
 Post 2: [The Truthful Art (Ch3 & Ch4): A science state of mind](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch3-&-Ch4)%E2%80%8A:-A-science-state-of-mind)
+
+Post 3: [The Truthful Art (Ch5 & Ch6): Mr. Holmes](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch5-&-Ch6)%E2%80%8A:-Mr.-Holmes)
