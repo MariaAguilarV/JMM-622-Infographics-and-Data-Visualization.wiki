@@ -6,6 +6,6 @@ Post 2: [The Truthful Art (Ch3 & Ch4): A science state of mind](https://github.c
 <br>
 Post 3: [The Truthful Art (Ch5 & Ch6): Mr. Holmes](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch5-&-Ch6)%E2%80%8A:-Mr.-Holmes)
 <br>
-Post 4: [The Truthful Art (Ch7 & Ch8): X Y](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch7-&-Ch8)%E2%80%8A:-X-Y)
+Post 4: [The Truthful Art (Ch7 & Ch8): ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch7-&-Ch8)%E2%80%8A:)
 <br>
-Post 5: [The Truthful Art (Ch9 & Ch10): ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch9-&-Ch10)%E2%80%8A:)
+Post 5: [The Truthful Art (Ch9 & Ch10) ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch9-&-Ch10)%E2%80%8A:)
