@@ -5,4 +5,7 @@ After reading these chapters, I thought about a common cover page of a renowned 
 The whole report can be found [here](https://gestion.pe/peru/politica/desaprobacion-martin-vizcarra-sube-46-aprobacion-cae-42-abril-265307)
 
 ![](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/blob/master/Blog6_DiarioGestion.jpeg)
+</br>
+</br>
+</br>
 ![](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/blob/master/Blog6_DataSheetDiarioGestion.png)
