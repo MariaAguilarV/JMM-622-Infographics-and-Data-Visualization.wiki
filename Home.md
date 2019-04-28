@@ -9,3 +9,6 @@ Post 3: [The Truthful Art (Ch5 & Ch6): Mr. Holmes](https://github.com/MariaAguil
 Post 4: [The Truthful Art (Ch7 & Ch8): ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch7-&-Ch8)%E2%80%8A:)
 <br>
 Post 5: [The Truthful Art (Ch9 & Ch10) ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch9-&-Ch10)%E2%80%8A:)
+<br>
+Post 6: [The Truthful Art (Ch9 & Ch10) ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch11-&-Ch12)%E2%80%8A:)
+
