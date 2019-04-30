@@ -11,4 +11,5 @@ Post 4: [The Truthful Art (Ch7 & Ch8): ](https://github.com/MariaAguilarV/JMM-62
 Post 5: [The Truthful Art (Ch9 & Ch10) ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch9-&-Ch10)%E2%80%8A:)
 <br>
 Post 6: [The Truthful Art (Ch11 & Ch12) ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Ch11-&-Ch12)%E2%80%8A:)
-
+<br>
+Post 7: [The Truthful Art (Ch11 & Ch12) ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Functional-Art-(Intro,-Ch1-&-Ch2))
