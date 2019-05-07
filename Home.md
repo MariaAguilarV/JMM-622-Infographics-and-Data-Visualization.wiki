@@ -17,4 +17,5 @@ Post 7: [The Functional Art (Intro, Ch1 & Ch2) ](https://github.com/MariaAguilar
 Post 8: [The Functional Art (Profile 7: Hans Rosling) ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Functional-Art-(Profile-7:-Hans-Rosling))
 <br>
 Post 9: [The Functional Art (Profile 1: John Grimwade) ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Truthful-Art-(Profile-1:-John-Grimwade))
-
+<br>
+Post 10: [The Functional Art (Profile 2: Juan Velaso and Fernando Baptista) ](https://github.com/MariaAguilarV/JMM-622-Infographics-and-Data-Visualization/wiki/The-Functional-Art-(Profile-2:-Juan-Velasco-and-Fernando-Baptista))
